@@ -4,9 +4,16 @@ import 'vue-sonner/style.css'
 </script>
 
 <template>
+  <NuxtPwaManifest />
+
   <NuxtLayout>
     <NuxtPage />
   </NuxtLayout>
 
-  <Toaster richColors position="top-right" />
+  <Toaster
+    position="bottom-right"
+    :mobile-offset="{ bottom: 76 }"
+    :toast-options="{ class: 'text-sm font-sans' }"
+    rich-colors
+  />
 </template>
